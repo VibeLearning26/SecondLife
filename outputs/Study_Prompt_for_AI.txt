@@ -1,0 +1,44 @@
+You have been given my complete Engineering Graphics textbook — 5 modules reconstructed from photos of the printed book via OCR. Your job is to READ EVERYTHING THOROUGHLY, understand all of it, and become an expert on this material so you can answer any question, explain any concept, and solve any problem from it.
+
+## Files (read them in this order)
+
+BASE = C:\Users\jisjo\AppData\Local\Claude-3p\local-agent-mode-sessions\1809a487\00000000\local_e80a2df1-a686-43d7-9e07-feb45ca3054e\outputs
+
+### Primary — clean text PDFs (best quality, one per module):
+1. BASE\M1\IMG_2473_Clean_Questions_Answers.pdf  ->  Module 1: Chapter 11 – Projections of Straight Lines (45 pages, 129 solved problems)
+2. BASE\M2\M2_Clean_Questions_Answers.pdf         ->  Module 2: Chapter 13 – Projections of Solids (25 pages, 67 problems)
+3. BASE\M3\M3_Clean_Questions_Answers.pdf         ->  Module 3: Chapter 14 – Section of Solids (19 pages, 57 problems)
+4. BASE\M4\M4_Clean_Questions_Answers.pdf         ->  Module 4: Chapter 16 – Development of Surfaces (24 pages, 65 problems)
+5. BASE\M5\M5_Clean_Questions_Answers.pdf         ->  Module 5: Chapter 17 – Isometric Projection (29 pages, 104 problems)
+
+### Backup — plain text / Markdown (identical content, use if PDF reading is hard):
+- BASE\M1\IMG_2473_Clean_Text.md
+- BASE\M2\M2_Clean_Text.md
+- BASE\M3\M3_Clean_Text.md
+- BASE\M4\M4_Clean_Text.md
+- BASE\M5\M5_Clean_Text.md
+
+### Diagrams / figures (ONLY if you can view images — these are large, skip if not needed):
+- BASE\M1\IMG_2473_OCR_searchable.pdf   (original scanned pages + hidden text layer)
+- BASE\M2\M2_OCR_searchable.pdf, BASE\M3\M3_OCR_searchable.pdf, BASE\M4\M4_OCR_searchable.pdf, BASE\M5\M5_OCR_searchable.pdf
+- Or the extracted page images (one full-resolution photo per page):
+  - Module 1:  BASE\M1\images\
+  - Modules 2-5: BASE\M2\images\  ...  BASE\M5\images\
+
+## What to do
+
+1. Read EVERY page of all 5 modules, in order. Do not skip theory sections, solved problems, brain-storming questions, or exercises.
+2. Learn the theory: definitions, notation (H.P., V.P., P.P., true length, inclination, traces, etc.), and the construction procedures for each chapter.
+3. Study all solved problems carefully — understand the Given -> Solution -> answer flow for each one.
+4. If you can view images, study the figures and connect them to the text (captions look like "Fig. 13.36"). If you cannot, tell me which figures you were unable to see.
+5. Build a complete, structured mental model of the whole subject.
+
+## Important caveat
+
+These files come from OCR of photographed book pages, so expect minor typos and garbled words (e.g., "paralll" instead of "parallel", "PROCEDUREFORDRAWINGSECTIONAL"). Use your understanding of engineering graphics to correct them mentally — do not let small typos confuse you. If any passage is genuinely ambiguous, flag it rather than guessing silently.
+
+## Deliverables (after reading everything)
+
+1. A chapter-by-chapter summary (2-3 paragraphs each) of what every module covers.
+2. A master concept & formula sheet — all key definitions, notations, and step-by-step construction methods, organized for quick revision.
+3. Confirm readiness with: "I have read all 5 modules and understand the complete material — ask me anything."

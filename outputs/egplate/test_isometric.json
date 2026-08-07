@@ -1,0 +1,12 @@
+{
+  "module": "ISOMETRIC_PROJECTION",
+  "subtype": "solid_isometric",
+  "given": {
+    "solid_type": "cylinder",
+    "dimensions": {
+      "base_diameter": 60.0,
+      "height": 80.0
+    },
+    "orientation": "axis_vertical"
+  }
+}

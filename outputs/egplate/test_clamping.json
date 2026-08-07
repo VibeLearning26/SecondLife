@@ -1,0 +1,11 @@
+{
+  "module": "PROJECTIONS_OF_SOLIDS",
+  "subtype": "pyramid_axis_inclined",
+  "given": {
+    "base_polygon": 5,
+    "base_edge": 30.0,
+    "height": 60.0,
+    "axis_inclination_HP": 120.0,
+    "axis_inclination_VP": 30.0
+  }
+}

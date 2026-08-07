@@ -1,0 +1,9 @@
+{
+  "module": "DEVELOPMENT_OF_SURFACES",
+  "subtype": "pyramid_lateral",
+  "given": {
+    "base_polygon": 5,
+    "base_edge": 30.0,
+    "height": 75.0
+  }
+}
