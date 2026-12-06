@@ -1,8 +1,0 @@
-{
-  "module": "DEVELOPMENT_OF_SURFACES",
-  "subtype": "cone_lateral",
-  "given": {
-    "base_diameter": 100.0,
-    "height": 20.0
-  }
-}
